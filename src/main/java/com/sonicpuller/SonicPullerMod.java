@@ -122,7 +122,7 @@ public class SonicPullerMod implements ModInitializer {
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             if (ACTIVE_PULLS.isEmpty()) return;
 
-            Iterator> iterator = ACTIVE_PULLS.entrySet().iterator();
+            var iterator = ACTIVE_PULLS.entrySet().iterator();
             while (iterator.hasNext()) {
                 Map.Entry<UUID, ActivePull> entry = iterator.next();
                 ActivePull pull = entry.getValue();
