@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sonicpuller",
+  "version": "${version}",
+  "name": "Sonic Puller",
+  "description": "Server-side Sonic Boom Puller mod for cinematic Minecraft recording.",
+  "authors": ["Aditya69"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.sonicpuller.SonicPullerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
